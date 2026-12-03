@@ -1,18 +1,18 @@
 # Vaibhav Agrawal
 
-Software engineer working across financial technology, distributed systems, and performance-minded software. I’m building a rigorous foundation in quantitative finance through hands-on C++ and Python projects.
+Software engineer working across financial technology, distributed systems, and performance-minded software. My current focus is Python; I also build C++ systems projects as I deepen my foundation in quantitative finance.
 
 ## Current interests
 
+- Python for financial technology, data platforms, and backend systems
 - Market microstructure and exchange-style systems
-- C++ performance, concurrency, and system design
 - Probability, statistics, and quantitative research
-- Reliable data and backend platforms
+- C++ performance, concurrency, and system design
 
 ## Selected work
 
-- [Limit Order Book](https://github.com/VaibhavNITK/Limit-Order-Book) — C++20 price-time-priority order book with order lifecycle and matching-engine features. See the repository for implementation details and benchmark methodology.
 - [GeoPulse CLI](https://github.com/VaibhavNITK/geopulse-cli) — a networking-focused command-line project.
+- [Limit Order Book](https://github.com/VaibhavNITK/Limit-Order-Book) — C++20 price-time-priority order book with order lifecycle and matching-engine features. See the repository for implementation details; no latency result is claimed.
 - [Portfolio](https://github.com/VaibhavNITK/Portfolio) — personal portfolio site and engineering work.
 
 ## Background
