@@ -1,16 +1,29 @@
-## Hi there 👋
+# Vaibhav Agrawal
 
-<!--
-**VaibhavNITK/VaibhavNITK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer working across financial technology, distributed systems, and performance-minded software. I’m building a rigorous foundation in quantitative finance through hands-on C++ and Python projects.
 
-Here are some ideas to get you started:
+## Current interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Market microstructure and exchange-style systems
+- C++ performance, concurrency, and system design
+- Probability, statistics, and quantitative research
+- Reliable data and backend platforms
+
+## Selected work
+
+- [Limit Order Book](https://github.com/VaibhavNITK/Limit-Order-Book) — C++20 price-time-priority order book with order lifecycle and matching-engine features. See the repository for implementation details and benchmark methodology.
+- [GeoPulse CLI](https://github.com/VaibhavNITK/geopulse-cli) — a networking-focused command-line project.
+- [Portfolio](https://github.com/VaibhavNITK/Portfolio) — personal portfolio site and engineering work.
+
+## Background
+
+- Software Engineer at D. E. Shaw
+- Former Software Engineer Intern at Microsoft
+- B.Tech in Computer Science, National Institute of Technology Karnataka
+
+I share independent learning projects and experiments here. Any project marked as a demo or research exercise uses synthetic data and is not investment advice.
+
+## Find me
+
+- [LinkedIn](https://www.linkedin.com/in/vaibhav-agrawal-3037a3223/)
+- [Portfolio](https://portfolio-alpha-peach-95.vercel.app/)
